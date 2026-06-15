@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .main{
+        display: grid;
+        
+    }
+    .container-1 {
+        display: grid;
+        grid-template-columns: 1fr 1fr 50px;
+        height: 50px;
+    }
+
+    .container-2 {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(2, 2fr);
+        height: 50vh;
+    }
+
+    .red {
+        background-color: red;
+    }
+
+    .blue {
+        background-color: blue;
+    }
+
+    .green {
+        background-color: green;
+    }
+
+    .purple {
+        background-color: purple;
+        grid-column: 1/2;
+        grid-row: 1 / 3;
+    }
+
+    .orange {
+        background-color: rgb(255, 77, 0);
+        grid-column: 2/3;
+        grid-row: 1/2;
+    }
+
+    .pink {
+        background-color: pink;
+        grid-column: 3/4;
+        grid-row: 1/2;
+    }
+</style>
+
+<body>
+    <div class="main">
+        <div class="container-1">
+            <div class="red"></div>
+            <div class="blue"></div>
+            <div class="green"></div>
+        </div>
+        <div class="container-2">
+            <div class="purple"></div>
+            <div class="orange"></div>
+            <div class="pink"></div>
+        </div>
+    </div>
+    </div>
+</body>
+
+</html>
